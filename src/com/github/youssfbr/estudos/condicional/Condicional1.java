@@ -1,6 +1,5 @@
 package com.github.youssfbr.estudos.condicional;
 
-import java.io.PrintStream;
 import java.util.Scanner;
 
 public class Condicional1 {
@@ -12,7 +11,9 @@ public class Condicional1 {
         int idade = scanner.nextInt();
 
         if (idade >= 18) {
-            final PrintStream printf = System.out.printf("Olá %s! Você tem %d anos de idade e você pode dirigir. \n" , nome , idade);
+            System.out.printf("Olá %s! Você tem %d anos de idade e você pode dirigir. \n" , nome , idade);
+        } else {
+            System.out.printf("Olá %s! Você tem %d anos de idade e você não pode dirigir. \n" , nome , idade);
         }
 
         System.out.println("Fim de execução do programa.");
