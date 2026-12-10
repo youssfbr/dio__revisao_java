@@ -14,15 +14,16 @@ public class Condicional9 {
         final Scanner scanner = new Scanner(System.in).useDelimiter("\n");
         System.out.println("Informe um numero de 1 até 7: ");
         int option = scanner.nextInt();
-        switch (option) {
-            case 1, 7 -> System.out.println("Fi de semana uhulll \\o/");
-            case 2 -> System.out.println("Segunda-feira");
-            case 3 -> System.out.println("Terça-feira");
-            case 4 -> System.out.println("Quarta-feira");
-            case 5 -> System.out.println("Quinta-feira");
-            case 6 -> System.out.println("Sexta-feira");
-            default -> System.out.println("Opção inválida!");
-        }
+        var message = switch (option) {
+            case 1, 7 -> "Fim de semana uhulll \\o/";
+            case 2 -> "Segunda-feira";
+            case 3 -> "Terça-feira";
+            case 4 -> "Quarta-feira";
+            case 5 -> "Quinta-feira";
+            case 6 -> "Sexta-feira";
+            default -> "Opção inválida!";
+        };
+        System.out.println(message);
 
         System.out.println("Fim de execução do programa.");
     }
