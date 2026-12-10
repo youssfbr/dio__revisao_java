@@ -16,7 +16,8 @@ public class Condicional6 {
         int option = scanner.nextInt();
         switch (option) {
             case 1:
-                System.out.println("Domingo");
+            case 7:
+                System.out.println("Fim de semana uhulll \\o/");
                 break;
             case 2:
                 System.out.println("Segunda-feira");
@@ -32,9 +33,6 @@ public class Condicional6 {
                 break;
             case 6:
                 System.out.println("Sexta-feira");
-                break;
-            case 7:
-                System.out.println("Sábado");
                 break;
             default:
                 System.out.println("Opção inválida!");
