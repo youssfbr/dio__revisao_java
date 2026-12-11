@@ -1,7 +1,5 @@
 package com.github.youssfbr.estudos.repeticoes;
 
-import java.util.Scanner;
-
 /**
  * Estrutura de repetição: permite executar um bloco de código várias vezes, enquanto uma condição for verdadeira.
  * A estrutura while verifica a condição antes de executar o bloco de código.
@@ -9,8 +7,6 @@ import java.util.Scanner;
 
 public class Repeticao03 {
     public static void main(String[] args) {
-
-        final Scanner scanner = new Scanner(System.in).useDelimiter("\n");
 
         /**
          *Podemos declarar a variável de controle fora do laço, e apenas inicializá-la dentro do laço.
