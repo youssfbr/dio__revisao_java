@@ -1,8 +1,8 @@
-package com.github.youssfbr.estudos.condicional;
+package com.github.youssfbr.estudos.condicionais;
 
 import java.util.Scanner;
 
-public class Condicional7 {
+public class Condicional6 {
 
     /**
      * Operador switch: permite verificar múltiplas condições,
@@ -16,8 +16,7 @@ public class Condicional7 {
         int option = scanner.nextInt();
         switch (option) {
             case 1:
-            case 7:
-                System.out.println("Fim de semana uhulll \\o/");
+                System.out.println("Domingo");
                 break;
             case 2:
                 System.out.println("Segunda-feira");
@@ -33,6 +32,9 @@ public class Condicional7 {
                 break;
             case 6:
                 System.out.println("Sexta-feira");
+                break;
+            case 7:
+                System.out.println("Sábado");
                 break;
             default:
                 System.out.println("Opção inválida!");

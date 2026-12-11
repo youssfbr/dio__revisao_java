@@ -1,8 +1,8 @@
-package com.github.youssfbr.estudos.condicional;
+package com.github.youssfbr.estudos.condicionais;
 
 import java.util.Scanner;
 
-public class Condicional3 {
+public class Condicional4 {
 
     /**
      * Operador ||: permite verificar múltiplas condições,
@@ -19,11 +19,13 @@ public class Condicional3 {
         System.out.println("Você é emancipado? (S/N) ");
         var isEmaancipado = scanner.next().equalsIgnoreCase("s");
 
-        if ((idade >= 18) || (idade >= 16 && isEmaancipado)) {
-            System.out.printf("Olá %s! Você tem %d anos de idade e você pode dirigir. \n" , nome , idade);
+        boolean podeDirigir = (idade >= 18) || (idade >= 16 && isEmaancipado);
+        String message = "";
 
+        if (podeDirigir) {
+            message = String.format("Olá %s! Você tem %d anos de idade e você pode dirigir. \n" , nome , idade);
         } else {
-            System.out.printf("Olá %s! Você tem %d anos de idade e você não pode dirigir. \n" , nome , idade);
+            message = String.format("Olá %s! Você tem %d anos de idade e você não pode dirigir. \n" , nome , idade);
         }
 
         System.out.println("Fim de execução do programa.");

@@ -1,4 +1,4 @@
-package com.github.youssfbr.estudos.condicional;
+package com.github.youssfbr.estudos.condicionais;
 
 import java.util.Scanner;
 
