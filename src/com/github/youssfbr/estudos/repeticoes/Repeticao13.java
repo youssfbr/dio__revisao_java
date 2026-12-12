@@ -18,8 +18,6 @@ public class Repeticao13 {
             System.out.print("Digite seu nome (ou 'exit' para sair): ");
             name = scanner.next();
 
-           // if () break;
-
             System.out.println("Olá, " + name + "!");
 
         } while (name.equalsIgnoreCase("exit") == false); // while (name.equalsIgnoreCase("exit") == false) é a mesma coisa que while (!name.equalsIgnoreCase("exit"))
